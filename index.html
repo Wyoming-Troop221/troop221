@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Troop 221 Wyoming</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@700;800;900&family=Caveat:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* Layout: the flyer's vertical photo strip becomes the hero's left rail; green slab headline + script lead-ins carry through every section. */
+:root{
+  --bg:#f3f6f1; --bg-fade:#d6dfd1; --surface:#ffffff; --ink:#1e2a21; --muted:#55645a;
+  --green:#2b6a36; --green-deep:#1f4f28; --orange:#c06a1c; --line:#c9d4c4; --on-green:#f4f8f2;
+  --font-display:"Rokkitt", "Rockwell", Georgia, serif;
+  --font-script:"Caveat", "Segoe Script", cursive;
+  --font-body:"Source Sans 3", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#131a15; --bg-fade:#1c261f; --surface:#1a231d; --ink:#e4ebe2; --muted:#9fb0a4;
+  --green:#7cc088; --green-deep:#24502c; --orange:#e5975a; --line:#2e3c32; --on-green:#eef5ec; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#131a15; --bg-fade:#1c261f; --surface:#1a231d; --ink:#e4ebe2; --muted:#9fb0a4;
+  --green:#7cc088; --green-deep:#24502c; --orange:#e5975a; --line:#2e3c32; --on-green:#eef5ec; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--font-body)}
+img{max-width:100%}
+[hidden]{display:none!important}
+a{color:var(--green)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--font-display);color:var(--green);text-wrap:balance;margin:0;line-height:1}
+h2{font-size:clamp(2rem,4.5vw,2.9rem);font-weight:900;letter-spacing:.01em;text-transform:uppercase}
+.script{font-family:var(--font-script);font-weight:700;color:var(--ink);font-size:1.7rem;line-height:1}
+section{padding-block:clamp(48px,8vw,88px)}
+.sec-head{display:grid;gap:6px;margin-bottom:32px}
+
+.proto{background:var(--orange);color:#fff;font-size:14px;font-weight:600;text-align:center;padding-block:6px}
+header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--green-deep);color:var(--on-green)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--green-deep)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px;flex-wrap:wrap}
+.brand{font-family:var(--font-display);font-weight:900;font-size:1.45rem;color:var(--on-green);text-decoration:none;letter-spacing:.02em}
+.brand small{font-family:var(--font-body);font-weight:600;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;opacity:.8;margin-left:8px}
+.nav ul{display:flex;gap:4px 20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav ul a{color:var(--on-green);text-decoration:none;font-weight:600;font-size:15px}
+.nav ul a:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* Hero */
+.hero{background:linear-gradient(180deg,var(--bg) 0%,var(--bg-fade) 100%);padding-block:clamp(28px,5vw,56px)}
+.hero-grid{display:grid;grid-template-columns:minmax(150px,210px) 1fr minmax(150px,210px);gap:clamp(20px,3vw,40px);align-items:stretch}
+.strip{display:flex;flex-direction:column;gap:8px;min-height:0}
+.strip img{display:block;width:100%;flex:1 1 0;min-height:120px;object-fit:cover;max-width:100%;box-shadow:0 2px 8px rgb(0 0 0 / .18)}
+.hero-copy{min-width:0;display:grid;gap:18px;padding-block:8px;text-align:center;justify-items:center}
+.hero-copy .www{text-align:left}
+.hero-copy .cta-row{justify-content:center}
+.hero h1{font-size:clamp(3rem,7.4vw,5.9rem);font-weight:900;text-transform:uppercase;letter-spacing:.005em;line-height:.88}
+.tagline{font-family:var(--font-body);font-weight:700;color:var(--orange);font-size:clamp(1.3rem,2.6vw,1.9rem);letter-spacing:.04em;text-transform:uppercase;margin:0}
+.pillars{font-weight:700;color:var(--green);font-size:clamp(1.05rem,2vw,1.3rem);margin:0;line-height:1.5}
+.www{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:baseline;margin:6px 0 0;font-size:1.15rem}
+.www dt{font-family:var(--font-script);font-weight:700;font-size:2.1rem;line-height:1}
+.www dd{margin:0}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn{display:inline-block;padding:12px 22px;font-weight:700;text-decoration:none;border:2px solid var(--green);font-size:16px;cursor:pointer;font-family:var(--font-body)}
+.btn.primary{background:var(--green);color:var(--bg)}
+.btn.ghost{color:var(--green);background:transparent}
+.btn:hover{filter:brightness(1.08)}
+
+/* Program */
+.program{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line);border:2px solid var(--line)}
+.program article{background:var(--surface);padding:24px;display:grid;gap:8px;align-content:start}
+.program h3{font-size:1.6rem;font-weight:800;text-transform:uppercase}
+.program p{margin:0;color:var(--muted)}
+
+/* Since band */
+.band{background:var(--green-deep);color:var(--on-green)}
+.band .wrap{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,5vw,64px);align-items:center}
+.year{font-family:var(--font-display);font-weight:900;font-size:clamp(4.5rem,14vw,9rem);line-height:.8;color:var(--on-green)}
+.year span{display:block;font-family:var(--font-script);font-size:2rem;font-weight:700;color:var(--orange);margin-bottom:8px;line-height:1}
+.band p{margin:0;max-width:58ch;font-size:1.1rem}
+.band h2{color:var(--on-green);margin-bottom:12px}
+
+/* Events */
+.events{display:grid;gap:0;border-top:2px solid var(--green)}
+.event{display:grid;grid-template-columns:88px 1fr auto;gap:18px;align-items:center;padding-block:16px;border-bottom:1px solid var(--line)}
+.date{font-family:var(--font-display);text-align:center;color:var(--green);line-height:.9}
+.date b{display:block;font-size:2.3rem;font-weight:900}
+.date small{font-family:var(--font-body);font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+.event h3{font-size:1.35rem;font-weight:800;color:var(--ink)}
+.event p{margin:2px 0 0;color:var(--muted);font-size:.98rem}
+.tag{font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border:1.5px solid var(--green);color:var(--green);white-space:nowrap}
+.note{font-size:.92rem;color:var(--muted);margin-top:14px}
+
+/* Photos */
+/* Masonry columns: every photo keeps its own shape, nothing is cropped */
+.gallery{columns:3 260px;column-gap:10px}
+.gallery figure{margin:0 0 10px;position:relative;overflow:hidden;break-inside:avoid}
+.gallery img{width:100%;height:auto;display:block;max-width:100%;transition:transform .4s}
+.gallery figure:hover img{transform:scale(1.03)}
+.gallery figcaption{position:absolute;left:0;bottom:0;background:rgb(20 30 22 / .78);color:#f4f8f2;font-size:.85rem;font-weight:600;padding:4px 10px}
+
+/* Parents */
+.parents{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);padding:22px;display:grid;gap:8px;align-content:start}
+.card h3{font-size:1.4rem;font-weight:800}
+.card p{margin:0;color:var(--muted)}
+.card a{font-weight:700}
+
+/* Visit */
+.visit{background:linear-gradient(180deg,var(--bg-fade),var(--bg))}
+.visit-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,5vw,64px);align-items:start}
+.visit-grid > div{min-width:0}
+form{display:grid;gap:14px;background:var(--surface);padding:24px;border:2px solid var(--green)}
+label{display:grid;gap:4px;font-weight:600;font-size:.95rem}
+input,select,textarea{font:inherit;padding:10px 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ok{background:var(--green);color:var(--bg);padding:12px 14px;font-weight:600}
+.email{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.email code{font-family:var(--font-body);font-weight:700;font-size:1.05rem;user-select:all;overflow-wrap:anywhere}
+.copy{font:600 14px var(--font-body);padding:6px 12px;border:1.5px solid var(--green);background:transparent;color:var(--green);cursor:pointer}
+.facts{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.facts li{display:grid;grid-template-columns:110px 1fr;gap:10px}
+.facts b{color:var(--orange);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;padding-top:3px}
+
+footer{background:var(--green-deep);color:var(--on-green);padding-block:32px;font-size:.95rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer p{margin:0}
+.foot-col{display:grid;gap:6px;align-content:start;min-width:0}
+.foot-head{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;color:var(--orange)}
+.foot-links{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+footer a{color:var(--on-green)}
+
+@media (max-width:860px){
+  .program,.parents{grid-template-columns:1fr 1fr}
+  .visit-grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .hero-grid{grid-template-columns:1fr}
+  .strip{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+  .strip img{flex:0 0 44%;height:150px;min-height:0;scroll-snap-align:start}
+  .strip-r{order:3}
+  .program,.parents{grid-template-columns:1fr}
+  .band .wrap{grid-template-columns:1fr}
+  .event{grid-template-columns:64px 1fr}
+  .event .tag{display:none}
+  .gallery{columns:2}
+  .row2{grid-template-columns:1fr}
+  .nav ul{gap:4px 14px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="proto">Prototype for the troop committee. This is not the live site.</div>
+
+<header class="site">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="#top">TROOP 221<small>Wyoming, Ohio</small></a>
+    <ul>
+      <li><a href="#program">What we do</a></li>
+      <li><a href="#calendar">Calendar</a></li>
+      <li><a href="#photos">Photos</a></li>
+      <li><a href="#parents">Parents</a></li>
+      <li><a href="#visit">Visit a meeting</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="strip strip-l" aria-label="Troop photos">
+        <img src="img/rappel.jpg" alt="Scout in a helmet and harness on a rock face">
+        <img src="img/sailing.jpg" alt="Small sailboat with a red, white and blue sail on a lake">
+        <img src="img/cave.jpg" alt="Scout climbing down inside a cave">
+      </div>
+      <div class="hero-copy">
+        <p class="script" style="margin:0">Come and join Wyoming</p>
+        <h1>Boy Scout<br>Troop 221</h1>
+        <p class="tagline">Something for everyone</p>
+        <p class="pillars">Camping · Friendship · Cooking<br>Character · Service · Life Skills · And more!</p>
+        <dl class="www">
+          <dt>Who:</dt><dd>Boys 11 and up, or who have finished 5th grade</dd>
+          <dt>When:</dt><dd>Every Monday night, 7:45 to 9:00 pm, all year</dd>
+          <dt>Where:</dt><dd>Cabin Hall, Presbyterian Church of Wyoming</dd>
+        </dl>
+        <div class="cta-row">
+          <a class="btn primary" href="#visit">Visit a meeting</a>
+          <a class="btn ghost" href="#calendar">See what's coming up</a>
+        </div>
+      </div>
+      <div class="strip strip-r" aria-label="More troop photos">
+        <img src="img/zipline.jpg" style="object-position:50% 28%" alt="Scout in a helmet riding a zipline over the trees">
+        <img src="img/climbing.jpg" alt="Scouts climbing a sandstone cliff">
+        <img src="img/rail-cart.jpg" alt="Scouts and leaders on a rail cart at the Railroad Campout">
+      </div>
+    </div>
+  </div>
+
+  <section id="program">
+    <div class="wrap">
+      <div class="sec-head"><span class="script">What we do</span><h2>Scout-led, every week</h2></div>
+      <div class="program">
+        <article><h3>Camping</h3><p>We camp one or two nights most months, in every season.</p></article>
+        <article><h3>Cooking</h3><p>Patrols plan the menu, buy the food and cook it over the fire.</p></article>
+        <article><h3>Leadership</h3><p>Scouts run the meetings and the patrols. Adults coach.</p></article>
+        <article><h3>Outdoor skills</h3><p>Knots, navigation, first aid, climbing, paddling and caving.</p></article>
+        <article><h3>Service</h3><p>Projects for Wyoming, the church and Eagle candidates.</p></article>
+        <article><h3>Rank &amp; merit badges</h3><p>Steady progress from Scout rank to Eagle, at each scout's pace.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <div class="band">
+    <section class="wrap">
+      <div class="year"><span>Since</span>1917</div>
+      <div>
+        <h2>One of the oldest troops in the nation</h2>
+        <p>Troop 221 has met in Wyoming for more than a century. We meet every Monday the Wyoming City Schools are open, and right through the summer.</p>
+      </div>
+    </section>
+  </div>
+
+  <section id="calendar">
+    <div class="wrap">
+      <div class="sec-head"><span class="script">Coming up</span><h2>Troop calendar</h2></div>
+      <div class="events">
+        <div class="event"><div class="date"><small>Nov</small><b>13</b></div><div><h3>Campout: Orienteering</h3><p>Nov 13–15 · Camp Michaels, Union, KY</p></div><span class="tag">Campout</span></div>
+        <div class="event"><div class="date"><small>Dec</small><b>14</b></div><div><h3>Holiday party and climbing</h3><p>Monday troop meeting, 7:45 pm</p></div><span class="tag">Meeting</span></div>
+        <div class="event"><div class="date"><small>Jan</small><b>16</b></div><div><h3>Merit Badge Challenge</h3><p>8:30 am–3:30 pm · Fairfield High School. Second day Jan 30.</p></div><span class="tag">Merit badges</span></div>
+        <div class="event"><div class="date"><small>Jan</small><b>22</b></div><div><h3>Cabin camp and USAF Museum</h3><p>Jan 22–24 · Camp Hugh Taylor Birch, Yellow Springs, OH</p></div><span class="tag">Campout</span></div>
+        <div class="event"><div class="date"><small>Feb</small><b>05</b></div><div><h3>Lock-in</h3><p>Feb 5–7 · Location to be announced</p></div><span class="tag">Overnight</span></div>
+      </div>
+      <p class="note">From the troop's Google Calendar on Nov 9, 2026. On the live site this list updates by itself. Troop meetings are every Monday at 7:45 pm. <a href="https://calendar.google.com/calendar/embed?src=wyomingtroop221bsa%40gmail.com&amp;ctz=America%2FNew_York" target="_blank" rel="noopener">Open the full calendar</a></p>
+    </div>
+  </section>
+
+  <section id="photos" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><span class="script">Out there</span><h2>Recent adventures</h2></div>
+      <div class="gallery">
+        <figure><img src="img/zipline.jpg" alt="Scout in a helmet riding a zipline over the trees"><figcaption>Ziplining</figcaption></figure>
+        <figure><img src="img/climbing.jpg" alt="Scouts climbing a sandstone cliff"><figcaption>Rock climbing</figcaption></figure>
+        <figure><img src="img/sailing.jpg" alt="Sailboat on a lake"><figcaption>Sailing</figcaption></figure>
+        <figure><img src="img/cave.jpg" alt="Scout inside a cave"><figcaption>Caving</figcaption></figure>
+        <figure><img src="img/rappel.jpg" alt="Scout on a rappel line"><figcaption>Rappelling</figcaption></figure>
+        <figure><img src="img/rail-cart.jpg" alt="Scouts on a rail cart at a railyard"><figcaption>Railroad Campout · Railroading merit badge</figcaption></figure>
+      </div>
+      <div class="cta-row" style="margin-top:18px">
+        <a class="btn ghost" href="https://drive.google.com/drive/folders/1uNMgM0hz2OcFQCAql6Gx-8m9amZQNGBG" target="_blank" rel="noopener">See all troop photo albums</a>
+      </div>
+      <p class="note">Albums from 2017 to today, from Red River Gorge climbing to Oregon High Adventure, in the troop's Google Drive.</p>
+    </div>
+  </section>
+
+  <section id="parents" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><span class="script">For families</span><h2>Parent resources</h2></div>
+      <div class="parents">
+        <div class="card"><h3>Parent Guide</h3><p>How the troop is run, campouts, advancement, fees and uniforms. A 2026–27 edition is in the works.</p><a href="https://wyomingtroop221.org/wp-content/uploads/2023/02/Troop-221-Parent-Guide-22-23-edited.pdf" target="_blank" rel="noopener">Current guide (2022–23, PDF)</a></div>
+        <div class="card"><h3>Joining the troop</h3><p>Visit a few Monday meetings, then register online with Scouting America. We'll walk you through it.</p><a href="https://beascout.scouting.org/" target="_blank" rel="noopener">Register at BeAScout</a></div>
+        <div class="card"><h3>Health form</h3><p>Every scout needs a current Annual Health and Medical Record (Parts A and B) on file before campouts. Part C, the physical, is needed for summer camp and high adventure.</p><a href="https://www.scouting.org/health-and-safety/ahmr/" target="_blank" rel="noopener">Get the health form</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="visit">
+    <div class="wrap visit-grid">
+      <div>
+        <span class="script">Come see for yourself</span>
+        <h2 style="margin-top:6px">Visit a Monday meeting</h2>
+        <p>No sign-up needed to visit. Tell us you're coming and a scout leader will meet you at the door.</p>
+        <ul class="facts">
+          <li><b>When</b><span>Mondays, 7:45 to 9:00 pm</span></li>
+          <li><b>Where</b><span>Cabin Hall, Presbyterian Church of Wyoming, 225 Wyoming Ave.</span></li>
+          <li><b>Bring</b><span>Just your scout. Uniforms come later.</span></li>
+        </ul>
+        <div class="email"><code id="em">wyomingohscouts@gmail.com</code><button class="copy" id="copyBtn" type="button">Copy email</button></div>
+      </div>
+      <form id="visitForm" novalidate>
+        <div class="row2">
+          <label for="pname">Parent name<input id="pname" required autocomplete="name"></label>
+          <label for="pemail">Email<input id="pemail" type="email" required autocomplete="email"></label>
+        </div>
+        <div class="row2">
+          <label for="grade">Scout's grade<select id="grade"><option>5th (finished)</option><option>6th</option><option>7th</option><option>8th</option><option>High school</option></select></label>
+          <label for="when">Which Monday?<select id="when"><option>Nov 16</option><option>Nov 23</option><option>Nov 30</option><option>Not sure yet</option></select></label>
+        </div>
+        <label for="msg">Questions (optional)<textarea id="msg" rows="3"></textarea></label>
+        <button class="btn primary" type="submit">Let us know you're coming</button>
+        <p class="ok" id="ok" hidden>Thanks. In the prototype nothing is sent. On the live site this goes to the troop email.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-col">
+      <p><b>Troop 221</b> · Wyoming, Ohio · Since 1917</p>
+      <p>Cabin Hall, Presbyterian Church of Wyoming, 225 Wyoming Ave.</p>
+      <p>Chartered by the Presbyterian Church of Wyoming · Dan Beard Council</p>
+    </div>
+    <nav class="foot-col" aria-label="Scouting America links">
+      <p class="foot-head">Scouting America</p>
+      <ul class="foot-links">
+        <li><a href="https://www.scouting.org/" target="_blank" rel="noopener">Scouting.org</a></li>
+        <li><a href="https://beascout.scouting.org/" target="_blank" rel="noopener">Join (BeAScout)</a></li>
+        <li><a href="https://my.scouting.org/" target="_blank" rel="noopener">my.scouting.org: registration and training</a></li>
+        <li><a href="https://scoutbook.scouting.org/" target="_blank" rel="noopener">Scoutbook: track your scout's progress</a></li>
+        <li><a href="https://www.scouting.org/health-and-safety/ahmr/" target="_blank" rel="noopener">Health form</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<script>
+document.getElementById('visitForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const n=document.getElementById('pname'),m=document.getElementById('pemail');
+  if(!n.value.trim()){n.focus();return}
+  if(!m.checkValidity()||!m.value){m.focus();return}
+  document.getElementById('ok').hidden=false;
+});
+document.getElementById('copyBtn').addEventListener('click',async e=>{
+  const t=document.getElementById('em').textContent;
+  try{await navigator.clipboard.writeText(t);e.target.textContent='Copied'}
+  catch{const r=document.createRange();r.selectNodeContents(document.getElementById('em'));const s=getSelection();s.removeAllRanges();s.addRange(r);e.target.textContent='Selected, press Ctrl+C'}
+});
+</script>
+</body>
+</html>
