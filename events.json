@@ -1,0 +1,96 @@
+{
+ "month": "2026-12",
+ "events": [
+  {
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "title": "Holiday Party and Cimbing",
+   "detail": "Monday troop meeting, 7:45–9 pm",
+   "tag": "Meeting"
+  },
+  {
+   "start": "2027-01-08",
+   "end": "2027-01-10",
+   "title": "Campout: Cabin Camp and USAF Museum",
+   "detail": "Jan 8–10 · Camp Hugh Taylor Birch",
+   "tag": "Campout"
+  },
+  {
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "title": "Merit Badge Challenge",
+   "detail": "8:30 am–3:30 pm · Fairfield High School",
+   "tag": "Merit badges"
+  },
+  {
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "title": "Merit Badge Challenge",
+   "detail": "8:30 am–3:30 pm · Fairfield High School",
+   "tag": "Merit badges"
+  },
+  {
+   "start": "2027-02-05",
+   "end": "2027-02-06",
+   "title": "Lock-in",
+   "detail": "Feb 5–6 · Location to be announced",
+   "tag": "Overnight"
+  },
+  {
+   "start": "2027-03-05",
+   "end": "2027-03-07",
+   "title": "Campout: Backpacking",
+   "detail": "Mar 5–7 · Location to be announced",
+   "tag": "Campout"
+  },
+  {
+   "start": "2027-04-23",
+   "end": "2027-04-25",
+   "title": "Campout: Railroading Camporee",
+   "detail": "Apr 23–25 · Miami Whitewater Railroad",
+   "tag": "Campout"
+  },
+  {
+   "start": "2027-05-07",
+   "end": "2027-05-09",
+   "title": "Campout: Shooting Campout",
+   "detail": "May 7–9 · 3145 S Clarksville Rd, Clarksville, OH",
+   "tag": "Campout"
+  },
+  {
+   "start": "2027-05-17",
+   "end": "2027-05-17",
+   "title": "Court of Honor",
+   "detail": "Monday troop meeting, 7:45–9 pm",
+   "tag": "Ceremony"
+  },
+  {
+   "start": "2027-06-13",
+   "end": "2027-06-19",
+   "title": "Summer Camp @ Seven Ranges Scout Reservation",
+   "detail": "Jun 13–19 · Seven Ranges Scout Reservation",
+   "tag": "Summer camp"
+  },
+  {
+   "start": "2027-07-23",
+   "end": "2027-07-25",
+   "title": "Campout: Zip Line and Caving",
+   "detail": "Jul 23–25 · Great Saltpetre Cave",
+   "tag": "Campout"
+  },
+  {
+   "start": "2027-08-06",
+   "end": "2027-08-08",
+   "title": "Campout: TBD",
+   "detail": "Aug 6–8",
+   "tag": "Campout"
+  },
+  {
+   "start": "2027-08-22",
+   "end": "2027-08-22",
+   "title": "Troop 221 Court of Honor",
+   "detail": "9–10 am · Winton Woods",
+   "tag": "Ceremony"
+  }
+ ]
+}

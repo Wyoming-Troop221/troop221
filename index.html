@@ -82,6 +82,18 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .band p{margin:0;max-width:58ch;font-size:1.1rem}
 .band h2{color:var(--on-green);margin-bottom:12px}
 
+/* Eagle honor roll */
+.eagle-head{display:flex;align-items:center;gap:clamp(18px,3vw,36px);margin-bottom:32px}
+.eagle-head img{width:clamp(96px,13vw,150px);height:auto;flex:none}
+.eagle-head .sec-head{margin:0;min-width:0}
+.eagle-head p{margin:4px 0 0;font-size:1.1rem;color:var(--muted)}
+.decade{display:grid;grid-template-columns:120px 1fr;gap:18px;padding-block:16px;border-top:1px solid var(--line)}
+.decade:first-child{border-top:2px solid var(--green)}
+.decade h3{font-size:1.8rem;font-weight:900}
+.decade ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 28px}
+.decade li{display:flex;justify-content:space-between;gap:10px;font-weight:600}
+.decade b{color:var(--orange);font-variant-numeric:tabular-nums}
+
 /* Events */
 .events{display:grid;gap:0;border-top:2px solid var(--green)}
 .event{display:grid;grid-template-columns:88px 1fr auto;gap:18px;align-items:center;padding-block:16px;border-bottom:1px solid var(--line)}
@@ -145,7 +157,9 @@ footer a{color:var(--on-green)}
   .band .wrap{grid-template-columns:1fr}
   .event{grid-template-columns:64px 1fr}
   .event .tag{display:none}
+  section[id]{scroll-margin-top:100px}
   .gallery{columns:2}
+  .decade{grid-template-columns:1fr;gap:8px}
   .row2{grid-template-columns:1fr}
   .nav ul{gap:4px 14px}
 }
@@ -164,6 +178,7 @@ footer a{color:var(--on-green)}
       <li><a href="#photos">Photos</a></li>
       <li><a href="#parents">Parents</a></li>
       <li><a href="#visit">Visit a meeting</a></li>
+      <li><a href="#eagles">Eagles</a></li>
     </ul>
   </nav>
 </header>
@@ -226,14 +241,8 @@ footer a{color:var(--on-green)}
   <section id="calendar">
     <div class="wrap">
       <div class="sec-head"><span class="script">Coming up</span><h2>Troop calendar</h2></div>
-      <div class="events">
-        <div class="event"><div class="date"><small>Nov</small><b>13</b></div><div><h3>Campout: Orienteering</h3><p>Nov 13–15 · Camp Michaels, Union, KY</p></div><span class="tag">Campout</span></div>
-        <div class="event"><div class="date"><small>Dec</small><b>14</b></div><div><h3>Holiday party and climbing</h3><p>Monday troop meeting, 7:45 pm</p></div><span class="tag">Meeting</span></div>
-        <div class="event"><div class="date"><small>Jan</small><b>16</b></div><div><h3>Merit Badge Challenge</h3><p>8:30 am–3:30 pm · Fairfield High School. Second day Jan 30.</p></div><span class="tag">Merit badges</span></div>
-        <div class="event"><div class="date"><small>Jan</small><b>22</b></div><div><h3>Cabin camp and USAF Museum</h3><p>Jan 22–24 · Camp Hugh Taylor Birch, Yellow Springs, OH</p></div><span class="tag">Campout</span></div>
-        <div class="event"><div class="date"><small>Feb</small><b>05</b></div><div><h3>Lock-in</h3><p>Feb 5–7 · Location to be announced</p></div><span class="tag">Overnight</span></div>
-      </div>
-      <p class="note">From the troop's Google Calendar on Nov 9, 2026. On the live site this list updates by itself. Troop meetings are every Monday at 7:45 pm. <a href="https://calendar.google.com/calendar/embed?src=wyomingtroop221bsa%40gmail.com&amp;ctz=America%2FNew_York" target="_blank" rel="noopener">Open the full calendar</a></p>
+      <div class="events" id="events"><p class="note">Loading events…</p></div>
+      <p class="note">Campouts and special events, straight from the troop's Google Calendar. Troop meetings are Mondays at 7:45 pm. <a href="https://calendar.google.com/calendar/embed?src=wyomingtroop221bsa%40gmail.com&amp;ctz=America%2FNew_York" target="_blank" rel="noopener">Open the full calendar</a></p>
     </div>
   </section>
 
@@ -294,6 +303,82 @@ footer a{color:var(--on-green)}
       </form>
     </div>
   </section>
+
+  <section id="eagles">
+    <div class="wrap">
+      <div class="eagle-head">
+        <img src="img/eagle-scout.png" width="480" height="590" alt="Eagle Scout emblem, Scouting America">
+        <div class="sec-head"><span class="script">Scouting's highest rank</span><h2>Eagle Scout Honor Roll</h2>
+          <p>43 Troop 221 scouts have earned Eagle since 1921.</p></div>
+      </div>
+      <!-- To add an Eagle: add a line at the top of the right decade and raise the count above. -->
+      <div class="honor">
+        <div class="decade"><h3>2020s</h3><ul>
+          <li><span>Jackson D’Alconzo</span> <b>2026</b></li>
+          <li><span>Gram Pearman</span> <b>2025</b></li>
+          <li><span>Marshall Peyton</span> <b>2024</b></li>
+          <li><span>Louis Jahnigen</span> <b>2024</b></li>
+          <li><span>Charley Babb</span> <b>2023</b></li>
+          <li><span>Samuel Easton</span> <b>2022</b></li>
+          <li><span>William Helser</span> <b>2022</b></li>
+          <li><span>Ben Parker</span> <b>2020</b></li>
+        </ul></div>
+        <div class="decade"><h3>2010s</h3><ul>
+          <li><span>Evan Morley</span> <b>2019</b></li>
+          <li><span>Alexander Easton</span> <b>2018</b></li>
+          <li><span>Jeffrey Bonner</span> <b>2018</b></li>
+          <li><span>Ian Kite</span> <b>2018</b></li>
+          <li><span>Abe Wickstrom</span> <b>2016</b></li>
+          <li><span>David Easton</span> <b>2016</b></li>
+          <li><span>Ean Casada</span> <b>2015</b></li>
+          <li><span>Ian Goertzen</span> <b>2014</b></li>
+          <li><span>Stephen Cholvat</span> <b>2014</b></li>
+          <li><span>Jared Winter</span> <b>2014</b></li>
+          <li><span>Myles Beresford, IV</span> <b>2013</b></li>
+          <li><span>Ben Gorby</span> <b>2013</b></li>
+          <li><span>Brett Callaghan</span> <b>2011</b></li>
+          <li><span>Matt Larson</span> <b>2011</b></li>
+          <li><span>Vaughn Bostwick</span> <b>2011</b></li>
+          <li><span>Jonathan Finney</span> <b>2011</b></li>
+          <li><span>Andrew Goertzen</span> <b>2011</b></li>
+        </ul></div>
+        <div class="decade"><h3>2000s</h3><ul>
+          <li><span>Marcus Finney</span> <b>2008</b></li>
+        </ul></div>
+        <div class="decade"><h3>1990s</h3><ul>
+          <li><span>Greg Weckenbrock</span> <b>1999</b></li>
+          <li><span>Eric Weckenbrock</span> <b>1996</b></li>
+        </ul></div>
+        <div class="decade"><h3>1980s</h3><ul>
+          <li><span>Kurt Krieg</span> <b>1988</b></li>
+          <li><span>Taylor Greenwald</span> <b>1986</b></li>
+          <li><span>Kevin Krieg</span> <b>1986</b></li>
+          <li><span>Mark Giesey</span> <b>1980</b></li>
+        </ul></div>
+        <div class="decade"><h3>1970s</h3><ul>
+          <li><span>Joe Giesey, III</span> <b>1977</b></li>
+          <li><span>Eric Mooney</span> <b>1977</b></li>
+          <li><span>Cliff Chang</span> <b>1977</b></li>
+        </ul></div>
+        <div class="decade"><h3>1960s</h3><ul>
+          <li><span>Foreman Friend, Jr.</span> <b>1961</b></li>
+          <li><span>Bruce Harris</span> <b>1961</b></li>
+        </ul></div>
+        <div class="decade"><h3>1940s</h3><ul>
+          <li><span>John Thinnes</span> <b>1943</b></li>
+          <li><span>Jerry Lavender, Jr.</span> <b>1942</b></li>
+        </ul></div>
+        <div class="decade"><h3>1930s</h3><ul>
+          <li><span>Charles Forsyth</span> <b>1937</b></li>
+          <li><span>Paul S. Forsyth</span> <b>1934</b></li>
+        </ul></div>
+        <div class="decade"><h3>1920s</h3><ul>
+          <li><span>Charles A. Maish</span> <b>1928</b></li>
+          <li><span>Thomas Lewis</span> <b>1921</b></li>
+        </ul></div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -329,6 +414,30 @@ document.getElementById('copyBtn').addEventListener('click',async e=>{
   try{await navigator.clipboard.writeText(t);e.target.textContent='Copied'}
   catch{const r=document.createRange();r.selectNodeContents(document.getElementById('em'));const s=getSelection();s.removeAllRanges();s.addRange(r);e.target.textContent='Selected, press Ctrl+C'}
 });
+</script>
+<script>
+// events.json is refreshed from the troop's Google Calendar by .github/workflows/calendar.yml
+(async () => {
+  const box = document.getElementById('events');
+  const el = (tag, text, cls) => { const n = document.createElement(tag); if (text) n.textContent = text; if (cls) n.className = cls; return n; };
+  try {
+    const res = await fetch('events.json', {cache: 'no-cache'});
+    if (!res.ok) throw new Error(res.status);
+    const today = new Date().toLocaleDateString('en-CA', {timeZone: 'America/New_York'});
+    const events = (await res.json()).events.filter(e => e.end >= today).slice(0, 6);
+    if (!events.length) throw new Error('no events');
+    box.replaceChildren(...events.map(e => {
+      const row = el('div', '', 'event'), date = el('div', '', 'date'), info = el('div');
+      const month = new Date(e.start + 'T12:00').toLocaleDateString('en-US', {month: 'short'});
+      date.append(el('small', month), el('b', e.start.slice(8)));
+      info.append(el('h3', e.title), el('p', e.detail));
+      row.append(date, info, el('span', e.tag, 'tag'));
+      return row;
+    }));
+  } catch {
+    box.replaceChildren(el('p', 'Open the full calendar below to see what is coming up.', 'note'));
+  }
+})();
 </script>
 </body>
 </html>
