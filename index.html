@@ -295,7 +295,7 @@ footer a{color:var(--on-green)}
         </div>
         <div class="row2">
           <label for="grade">Scout's grade<select id="grade"><option>5th (finished)</option><option>6th</option><option>7th</option><option>8th</option><option>High school</option></select></label>
-          <label for="when">Which Monday?<select id="when"><option>Nov 16</option><option>Nov 23</option><option>Nov 30</option><option>Not sure yet</option></select></label>
+          <label for="when">Which Monday?<select id="when"><option>Not sure yet</option></select></label>
         </div>
         <label for="msg">Questions (optional)<textarea id="msg" rows="3"></textarea></label>
         <button class="btn primary" type="submit">Let us know you're coming</button>
@@ -424,7 +424,13 @@ document.getElementById('copyBtn').addEventListener('click',async e=>{
     const res = await fetch('events.json', {cache: 'no-cache'});
     if (!res.ok) throw new Error(res.status);
     const today = new Date().toLocaleDateString('en-CA', {timeZone: 'America/New_York'});
-    const events = (await res.json()).events.filter(e => e.end >= today).slice(0, 6);
+    const data = await res.json();
+    // Visit form: the next four regular meeting nights on the calendar
+    const when = document.getElementById('when');
+    when.prepend(...(data.meetings || []).filter(d => d >= today).slice(0, 4).map(d =>
+      el('option', new Date(d + 'T12:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'}))));
+    when.selectedIndex = 0;
+    const events = data.events.filter(e => e.end >= today).slice(0, 6);
     if (!events.length) throw new Error('no events');
     box.replaceChildren(...events.map(e => {
       const row = el('div', '', 'event'), date = el('div', '', 'date'), info = el('div');

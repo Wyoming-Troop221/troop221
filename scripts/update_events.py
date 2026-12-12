@@ -1,7 +1,8 @@
 """Turn the troop's public Google Calendar into events.json for the website.
 
-Run by .github/workflows/calendar.yml. Plain weekly meetings are left out, so the
-page shows campouts and special events. If the calendar can't be read this fails
+Run by .github/workflows/calendar.yml. Plain weekly meetings are left out of the
+events, so the page shows campouts and special events; their dates go in "meetings"
+for the visit form. If the calendar can't be read this fails
 and the last good events.json stays in place.
 """
 import json
@@ -87,19 +88,30 @@ def shape(ev):
             "detail": " · ".join(p for p in (when, where) if p), "tag": tag}
 
 
+def meeting_day(ev):
+    """Date of a regular Monday meeting. Special nights are skipped: they may be elsewhere."""
+    name = " ".join(str(ev.get("SUMMARY", "")).split()).lower()
+    if name != "troop meeting" or ev.get("STATUS") == "CANCELLED":
+        return None
+    start = ev["DTSTART"].dt
+    start = start.astimezone(TZ).date() if isinstance(start, datetime) else start
+    return start.isoformat() if start.weekday() == 0 else None
+
+
 def main():
     with urllib.request.urlopen(FEED, timeout=60) as r:
         cal = icalendar.Calendar.from_ical(r.read())
     today = datetime.now(TZ).date()
-    found = recurring_ical_events.of(cal).between(today, today + timedelta(days=365))
+    found = list(recurring_ical_events.of(cal).between(today, today + timedelta(days=365)))
     events = sorted(filter(None, map(shape, found)), key=lambda e: (e["start"], e["title"]))
+    meetings = sorted(set(filter(None, map(meeting_day, found))))
     # The month makes sure there is a commit at least monthly: GitHub switches off
     # scheduled jobs in public repos after 60 days without activity.
-    out = {"month": f"{today:%Y-%m}", "events": events}
+    out = {"month": f"{today:%Y-%m}", "meetings": meetings, "events": events}
     with open("events.json", "w", encoding="utf-8", newline="\n") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    print(f"{len(events)} events")
+    print(f"{len(events)} events, {len(meetings)} meetings")
 
 
 if __name__ == "__main__":
