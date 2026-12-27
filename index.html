@@ -76,10 +76,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* Since band */
 .band{background:var(--green-deep);color:var(--on-green)}
-.band .wrap{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,5vw,64px);align-items:center}
-.year{font-family:var(--font-display);font-weight:900;font-size:clamp(4.5rem,14vw,9rem);line-height:.8;color:var(--on-green)}
-.year span{display:block;font-family:var(--font-script);font-size:2rem;font-weight:700;color:var(--orange);margin-bottom:8px;line-height:1}
-.band p{margin:0;max-width:58ch;font-size:1.1rem}
+.band .wrap{text-align:center}
+.band p{margin:0 auto;max-width:58ch;font-size:1.1rem}
+.band figure{margin:0 0 24px;display:grid;gap:10px;justify-items:center}
+.band figure img{width:min(300px,70vw);height:auto}
+.band figcaption{font-weight:600;font-size:.95rem}
+.band .history{margin-top:16px}
+.band .history a{color:#f2a766;font-weight:700}
 .band h2{color:var(--on-green);margin-bottom:12px}
 
 /* Eagle honor roll */
@@ -154,7 +157,6 @@ footer a{color:var(--on-green)}
   .strip img{flex:0 0 44%;height:150px;min-height:0;scroll-snap-align:start}
   .strip-r{order:3}
   .program,.parents{grid-template-columns:1fr}
-  .band .wrap{grid-template-columns:1fr}
   .event{grid-template-columns:64px 1fr}
   .event .tag{display:none}
   section[id]{scroll-margin-top:100px}
@@ -187,7 +189,7 @@ footer a{color:var(--on-green)}
   <div class="hero">
     <div class="wrap hero-grid">
       <div class="strip strip-l" aria-label="Troop photos">
-        <img src="img/rappel.jpg" alt="Scout in a helmet and harness on a rock face">
+        <img src="img/campsite.jpg" alt="Campfire ring, camp chairs and tents at a troop campsite">
         <img src="img/sailing.jpg" alt="Small sailboat with a red, white and blue sail on a lake">
         <img src="img/cave.jpg" alt="Scout climbing down inside a cave">
       </div>
@@ -195,9 +197,9 @@ footer a{color:var(--on-green)}
         <p class="script" style="margin:0">Come and join Wyoming</p>
         <h1>Boy Scout<br>Troop 221</h1>
         <p class="tagline">Something for everyone</p>
-        <p class="pillars">Camping · Friendship · Cooking<br>Character · Service · Life Skills · And more!</p>
+        <p class="pillars">Camping · Hiking · Cooking<br>Outdoor Adventure · Community Service<br>Life Skills · And more!</p>
         <dl class="www">
-          <dt>Who:</dt><dd>Boys 11 and up, or who have finished 5th grade</dd>
+          <dt>Who:</dt><dd>Boys 11 &amp; up, or 10 &amp; in the 5th grade and join on or after March 1st</dd>
           <dt>When:</dt><dd>Most Monday nights, 7:45 to 9:00 pm, all year</dd>
           <dt>Where:</dt><dd>Cabin Hall, Presbyterian Church of Wyoming</dd>
         </dl>
@@ -208,7 +210,7 @@ footer a{color:var(--on-green)}
       </div>
       <div class="strip strip-r" aria-label="More troop photos">
         <img src="img/zipline.jpg" style="object-position:50% 28%" alt="Scout in a helmet riding a zipline over the trees">
-        <img src="img/climbing.jpg" alt="Scouts climbing a sandstone cliff">
+        <img src="img/bonfire.jpg" alt="Scouts silhouetted around a bonfire at night">
         <img src="img/rail-cart.jpg" alt="Scouts and leaders on a rail cart at the Railroad Campout">
       </div>
     </div>
@@ -230,10 +232,11 @@ footer a{color:var(--on-green)}
 
   <div class="band">
     <section class="wrap">
-      <div class="year"><span>Since</span>1917</div>
+      <figure><img src="img/veteran-110.png" width="640" height="163" alt="Red patch with 110 in gold thread"><figcaption>Our 110-year veteran unit bar</figcaption></figure>
       <div>
         <h2>One of the oldest troops in the nation</h2>
         <p>Troop 221 has met in Wyoming for more than a century. We meet most Mondays, all year, with breaks for holidays and school vacations.</p>
+        <p class="history"><a href="Troop-221-History.pdf" target="_blank" rel="noopener">Read the history of Troop 221 (PDF)</a></p>
       </div>
     </section>
   </div>
@@ -250,10 +253,13 @@ footer a{color:var(--on-green)}
     <div class="wrap">
       <div class="sec-head"><span class="script">Out there</span><h2>Recent adventures</h2></div>
       <div class="gallery">
-        <figure><img src="img/zipline.jpg" alt="Scout in a helmet riding a zipline over the trees"><figcaption>Ziplining</figcaption></figure>
-        <figure><img src="img/climbing.jpg" alt="Scouts climbing a sandstone cliff"><figcaption>Rock climbing</figcaption></figure>
+        <figure><img src="img/campsite.jpg" alt="Campfire ring, camp chairs and tents at a troop campsite"><figcaption>Camping</figcaption></figure>
         <figure><img src="img/sailing.jpg" alt="Sailboat on a lake"><figcaption>Sailing</figcaption></figure>
         <figure><img src="img/cave.jpg" alt="Scout inside a cave"><figcaption>Caving</figcaption></figure>
+        <figure><img src="img/tents.jpg" alt="Row of canvas tents in early sunlight"><figcaption>Summer camp</figcaption></figure>
+        <figure><img src="img/climbing.jpg" alt="Scouts climbing a sandstone cliff"><figcaption>Rock climbing</figcaption></figure>
+        <figure><img src="img/zipline.jpg" alt="Scout in a helmet riding a zipline over the trees"><figcaption>Ziplining</figcaption></figure>
+        <figure><img src="img/bonfire.jpg" alt="Scouts silhouetted around a bonfire at night"><figcaption>Bonfire</figcaption></figure>
         <figure><img src="img/rappel.jpg" alt="Scout on a rappel line"><figcaption>Rappelling</figcaption></figure>
         <figure><img src="img/rail-cart.jpg" alt="Scouts on a rail cart at a railyard"><figcaption>Railroad Campout · Railroading merit badge</figcaption></figure>
       </div>
@@ -269,7 +275,7 @@ footer a{color:var(--on-green)}
       <div class="sec-head"><span class="script">For families</span><h2>Parent resources</h2></div>
       <div class="parents">
         <div class="card"><h3>Parent Guide</h3><p>How the troop is run, campouts, summer camp, advancement, fees, uniforms, leader contacts and merit badge counselors.</p><a href="Troop-221-Parent-Guide-2026.pdf" target="_blank" rel="noopener">Parent Guide (revised Feb 2026, PDF)</a></div>
-        <div class="card"><h3>Joining the troop</h3><p>Visit a few Monday meetings, then register online with Scouting America. We'll walk you through it.</p><a href="https://beascout.scouting.org/" target="_blank" rel="noopener">Register at BeAScout</a></div>
+        <div class="card"><h3>Joining the troop</h3><p>Register online at the Scouting America website: click <a href="https://beascout.scouting.org/" target="_blank" rel="noopener">BeAScout</a>. On the website, enter ZIP Code 45215, select "Scouts BSA" from the drop-down menu and click the "Find a unit" tab. From the list presented, select "Troop 0221 Presbyterian Church of Wyoming" and click "Apply."</p></div>
         <div class="card"><h3>Health form</h3><p>Every scout needs a current Annual Health and Medical Record (Parts A and B) on file before campouts. Part C, the physical, is needed for summer camp and high adventure.</p><a href="https://www.scouting.org/health-and-safety/ahmr/" target="_blank" rel="noopener">Get the health form</a></div>
       </div>
     </div>
@@ -294,7 +300,7 @@ footer a{color:var(--on-green)}
           <label for="pemail">Email<input id="pemail" type="email" required autocomplete="email"></label>
         </div>
         <div class="row2">
-          <label for="grade">Scout's grade<select id="grade"><option>5th (finished)</option><option>6th</option><option>7th</option><option>8th</option><option>High school</option></select></label>
+          <label for="grade">Scout's grade<select id="grade"><option>5th</option><option>6th</option><option>7th</option><option>8th</option><option>High school</option></select></label>
           <label for="when">Which Monday?<select id="when"><option>Not sure yet</option></select></label>
         </div>
         <label for="msg">Questions (optional)<textarea id="msg" rows="3"></textarea></label>
@@ -384,7 +390,7 @@ footer a{color:var(--on-green)}
 <footer>
   <div class="wrap">
     <div class="foot-col">
-      <p><b>Troop 221</b> · Wyoming, Ohio · Since 1917</p>
+      <p><b>Troop 221</b> · Wyoming, Ohio</p>
       <p>Cabin Hall, Presbyterian Church of Wyoming, 225 Wyoming Ave.</p>
       <p>Chartered by the Presbyterian Church of Wyoming · Dan Beard Council</p>
     </div>
